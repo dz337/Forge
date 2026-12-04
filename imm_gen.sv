@@ -1,5 +1,6 @@
-// Gets actual numbers for ALU
+// Pulls hardcoded numbers directly from the 32-bit instruction
 // Looks at 32-bit instruction using opcode to find where value is
+// makes it to full 32-bit number
 // Different types, value is in different bit section
 
 module imm_gen (
