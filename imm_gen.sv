@@ -32,7 +32,7 @@ module imm_gen (
       //U-Type
       7'b0110111,
       7'b0010111: begin
-        imm_ext = {instr[31:12], 12'b0};d
+        imm_ext = {instr[31:12], 12'b0};
       end
 
       // J-Type
