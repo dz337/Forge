@@ -5,7 +5,7 @@
 
 // instruction tells which address ra1 and ra2 to look at
 // puts number from address into rd1 and rd2
-// rd1 and rd2 go into a and b
+// rd1 goes into a, rd2 goes into b (unless imm_ext from imm_gen instead)
 // answer goes into the result
 // result goes into wd 
 // stores wd data inside wa reg
