@@ -10,7 +10,7 @@
 // result goes into wd 
 // stores wd data inside wa reg
 
-module RegisterFile (
+module regfile (
   input logic clk, // clock signal
   input logic we, // Write Enable (RegWrite from Main Control) 
   input logic [4:0] ra1, // Read Register 1 address (bits 19-15)
