@@ -15,9 +15,9 @@ module pc (
   // sequential, only updates on rising clock edge
   always_ff @(posedge clk) begin
     if (rst) begin // if reset is 1 on clock edge, reset pc to all 0s
-      pc <= 32'b0;
+      pc_out <= 32'b0;
     end else if (en) begin // if enable is 1 on clock edge, copy new address to pc
-      pc <= pc_next;
+      pc_out <= pc_next;
     end
   end
 
