@@ -5,14 +5,14 @@
 
 module alu (
   input logic [31:0] a,b, // defines 32 input signals 
-  input logic [3:0] alu_control, // tells what operation to do
+  input logic [3:0] alu_ctrl, // tells what operation to do
     
   output logic [31:0] result, 
   output logic zero 
 );
 
   always_comb begin
-    case (alu_control)
+    case (alu_ctrl)
       4'b0000: result = a & b; // And                               
       4'b0001: result = a | b; // Or                              
       4'b0010: result = a + b; // Plus                               
