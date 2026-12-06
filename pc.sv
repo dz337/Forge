@@ -9,7 +9,7 @@ module pc (
   input logic en, // enable, when 1, allows PC to move to next instruction, else freezes and holds current address
   input logic [31:0] pc_next, // next address, either from MUX picking pc + 4 or pc + imm_ext
 
-  output logic [31:0] pc // current address (goes to Instruction Memory and PC adders)
+  output logic [31:0] pc_out // current address (goes to Instruction Memory and PC adders)
 );
 
   // sequential, only updates on rising clock edge
